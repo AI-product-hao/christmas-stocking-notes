@@ -1,0 +1,362 @@
+[
+  {
+    "id": "bf-01",
+    "category": "best-friends",
+    "tone": "warm",
+    "text": "Thanks for being the one friend I can text at midnight without warning. Here is to more spontaneous coffee runs next year!"
+  },
+  {
+    "id": "bf-02",
+    "category": "best-friends",
+    "tone": "funny",
+    "text": "I was going to put coal in this pocket, then remembered you already carry our entire group chat on your back. Merry Christmas!"
+  },
+  {
+    "id": "bf-03",
+    "category": "best-friends",
+    "tone": "heartfelt",
+    "text": "No matter how busy this year got, catching up with you always felt like hitting reset. Grateful for you every season."
+  },
+  {
+    "id": "bf-04",
+    "category": "best-friends",
+    "tone": "playful",
+    "text": "IOU one iced latte, two bad karaoke songs, and zero judgment in 2027. Happy Christmas morning, bestie!"
+  },
+  {
+    "id": "bf-05",
+    "category": "best-friends",
+    "tone": "warm",
+    "text": "You deserve the coziest blanket, the hottest cocoa, and a whole holiday week where nobody asks you for a favor."
+  },
+  {
+    "id": "bf-06",
+    "category": "best-friends",
+    "tone": "funny",
+    "text": "Reminder: calories in Christmas cookies do not count if you eat them while recounting our chaotic road trip memories."
+  },
+  {
+    "id": "bf-07",
+    "category": "best-friends",
+    "tone": "heartfelt",
+    "text": "Thank you for celebrating my small wins like they were headlines. Wishing you the brightest December yet."
+  },
+  {
+    "id": "bf-08",
+    "category": "best-friends",
+    "tone": "playful",
+    "text": "Consider this pocket an official voucher for brunch on me the very first weekend we are both free in January."
+  },
+  {
+    "id": "bf-09",
+    "category": "best-friends",
+    "tone": "warm",
+    "text": "Even across miles and time zones, you are still my favorite notification on my phone. Merry Christmas!"
+  },
+  {
+    "id": "bf-10",
+    "category": "best-friends",
+    "tone": "heartfelt",
+    "text": "May your holidays be loud with laughter, soft on stress, and packed with snacks you do not have to share."
+  },
+  {
+    "id": "fam-01",
+    "category": "family",
+    "tone": "warm",
+    "text": "Still thinking about your legendary pie crust from Thanksgiving. Save me a corner seat by the fire on Christmas Eve!"
+  },
+  {
+    "id": "fam-02",
+    "category": "family",
+    "tone": "heartfelt",
+    "text": "Thank you for making every holiday feel like home no matter where we all end up living. Love you endlessly."
+  },
+  {
+    "id": "fam-03",
+    "category": "family",
+    "tone": "funny",
+    "text": "Official truce on board games this year—until someone lands on Boardwalk and flips the table. Merry Christmas, fam!"
+  },
+  {
+    "id": "fam-04",
+    "category": "family",
+    "tone": "warm",
+    "text": "Wishing you slow mornings, warm cinnamon rolls, and a quiet afternoon nap while someone else does the dishes."
+  },
+  {
+    "id": "fam-05",
+    "category": "family",
+    "tone": "playful",
+    "text": "Sending a virtual tangerine and shiny chocolate coins straight into your stocking since I cannot hand-deliver them yet!"
+  },
+  {
+    "id": "fam-06",
+    "category": "family",
+    "tone": "heartfelt",
+    "text": "So proud of everything you tackled this year. Take a deep breath this week and let everyone spoil you a little."
+  },
+  {
+    "id": "fam-07",
+    "category": "family",
+    "tone": "warm",
+    "text": "From our living room to yours, sending extra sparkle, health, and cozy sweaters for the whole new year ahead."
+  },
+  {
+    "id": "fam-08",
+    "category": "family",
+    "tone": "funny",
+    "text": "I promise not to spoil any wrapped gifts under the tree—mostly because I still have not wrapped mine yet. Love you!"
+  },
+  {
+    "id": "fam-09",
+    "category": "family",
+    "tone": "heartfelt",
+    "text": "Having you in the family group chat is the best part of every week. Here is to many more Sunday dinners!"
+  },
+  {
+    "id": "fam-10",
+    "category": "family",
+    "tone": "warm",
+    "text": "May our silly traditions stay intact and our hearts stay full all December long. Merry Christmas!"
+  },
+  {
+    "id": "cw-01",
+    "category": "coworkers",
+    "tone": "warm",
+    "text": "Thanks for being the calm voice on every Monday standup! Hope your inbox stays blessedly quiet until January."
+  },
+  {
+    "id": "cw-02",
+    "category": "coworkers",
+    "tone": "funny",
+    "text": "Wishing you a holiday break with zero Slack pings, zero slide decks, and strictly optional alarm clocks."
+  },
+  {
+    "id": "cw-03",
+    "category": "coworkers",
+    "tone": "appreciative",
+    "text": "Working alongside you made even our toughest sprints genuinely fun this year. Have a restful, joyful holiday!"
+  },
+  {
+    "id": "cw-04",
+    "category": "coworkers",
+    "tone": "playful",
+    "text": "Here is a pocket note of pure appreciation—no Jira ticket required. Enjoy every minute of your time off!"
+  },
+  {
+    "id": "cw-05",
+    "category": "coworkers",
+    "tone": "warm",
+    "text": "Thank you for always jumping in to help when deadlines got wild. Wishing you and yours a peaceful winter break."
+  },
+  {
+    "id": "cw-06",
+    "category": "coworkers",
+    "tone": "funny",
+    "text": "May your out-of-office auto-reply work harder than any of us did in Q4. Happy Holidays!"
+  },
+  {
+    "id": "cw-07",
+    "category": "coworkers",
+    "tone": "appreciative",
+    "text": "Your creativity and kindness set the tone for the whole team. Cheering for even bigger wins together next year!"
+  },
+  {
+    "id": "cw-08",
+    "category": "coworkers",
+    "tone": "warm",
+    "text": "Grab a warm mug, step away from the keyboard, and soak up some cozy December magic. You earned it!"
+  },
+  {
+    "id": "cw-09",
+    "category": "coworkers",
+    "tone": "playful",
+    "text": "Sending holiday cheer across the miles—even if we mostly know each other from waist-up video calls!"
+  },
+  {
+    "id": "cw-10",
+    "category": "coworkers",
+    "tone": "appreciative",
+    "text": "Grateful for your patience, quick wit, and reliable teammate energy all year round. Merry Christmas!"
+  },
+  {
+    "id": "cp-01",
+    "category": "couples",
+    "tone": "romantic",
+    "text": "Every season with you feels warm, even when it is freezing outside. Cannot wait to unwrap Christmas morning beside you."
+  },
+  {
+    "id": "cp-02",
+    "category": "couples",
+    "tone": "sweet",
+    "text": "Putting a date-night voucher in this pocket: hot chocolate walk, holiday lights, and zero chores for either of us."
+  },
+  {
+    "id": "cp-03",
+    "category": "couples",
+    "tone": "playful",
+    "text": "Still my favorite person to argue over which Christmas movie we watch first. Love you more than peppermint bark!"
+  },
+  {
+    "id": "cp-04",
+    "category": "couples",
+    "tone": "heartfelt",
+    "text": "Looking back on this year, every favorite memory has your laugh right in the middle of it. Merry Christmas, my love."
+  },
+  {
+    "id": "cp-05",
+    "category": "couples",
+    "tone": "sweet",
+    "text": "Count the miles down with me—soon enough we will be sharing the same couch and arguing over the cozy blanket."
+  },
+  {
+    "id": "cp-06",
+    "category": "couples",
+    "tone": "romantic",
+    "text": "You are the best surprise on my calendar all year long. Here is to our brightest chapter ahead."
+  },
+  {
+    "id": "cp-07",
+    "category": "couples",
+    "tone": "funny",
+    "text": "I hid this digital note because you always shake the physical boxes under the tree. Love your curiosity!"
+  },
+  {
+    "id": "cp-08",
+    "category": "couples",
+    "tone": "warm",
+    "text": "Thank you for being my safe harbor, my adventure partner, and my favorite goodnight text. Happy Holidays!"
+  },
+  {
+    "id": "cp-09",
+    "category": "couples",
+    "tone": "sweet",
+    "text": "One kiss under the mistletoe redeemed upon presentation of this stocking note. Terms never expire!"
+  },
+  {
+    "id": "cp-10",
+    "category": "couples",
+    "tone": "heartfelt",
+    "text": "Wherever next year takes us, walking into it hand in hand with you is all I could ever wish for."
+  },
+  {
+    "id": "cls-01",
+    "category": "classrooms",
+    "tone": "encouraging",
+    "text": "So proud of how curious and kind our whole class stayed this semester! Have a safe, playful winter break."
+  },
+  {
+    "id": "cls-02",
+    "category": "classrooms",
+    "tone": "cheerful",
+    "text": "Thank you for lending me a pen every single Tuesday without asking questions. You are a real classroom hero!"
+  },
+  {
+    "id": "cls-03",
+    "category": "classrooms",
+    "tone": "warm",
+    "text": "Wishing you snow days, great books, late sleep-ins, and zero pop quizzes until January!"
+  },
+  {
+    "id": "cls-04",
+    "category": "classrooms",
+    "tone": "funny",
+    "text": "May your winter break feel three times longer than the final exam week felt. Happy Holidays, study buddy!"
+  },
+  {
+    "id": "cls-05",
+    "category": "classrooms",
+    "tone": "appreciative",
+    "text": "Thanks for making group projects way less painful and always sharing your notes when anyone missed class."
+  },
+  {
+    "id": "cls-06",
+    "category": "classrooms",
+    "tone": "cheerful",
+    "text": "Cheers to surviving another semester together! Go enjoy your favorite holiday snacks and recharge."
+  },
+  {
+    "id": "cls-07",
+    "category": "classrooms",
+    "tone": "encouraging",
+    "text": "Your energy brightens the room even during 8 a.m. lectures. Wishing you an awesome new year!"
+  },
+  {
+    "id": "cls-08",
+    "category": "classrooms",
+    "tone": "warm",
+    "text": "Sending warm winter wishes to the best dorm hallway neighbor anyone could ask for. Safe travels home!"
+  },
+  {
+    "id": "cls-09",
+    "category": "classrooms",
+    "tone": "playful",
+    "text": "Gold star tucked into your stocking for never spoiling the ending of the show we all watch after class."
+  },
+  {
+    "id": "cls-10",
+    "category": "classrooms",
+    "tone": "encouraging",
+    "text": "Hope your holiday brings lots of laughter, family hugs, and fresh energy for next spring!"
+  },
+  {
+    "id": "ss-01",
+    "category": "secret-santa-clues",
+    "tone": "mysterious",
+    "text": "Clue #1: Your Secret Santa definitely drank iced coffee around you in December—even when it was freezing outside."
+  },
+  {
+    "id": "ss-02",
+    "category": "secret-santa-clues",
+    "tone": "playful",
+    "text": "Hint: We share at least one favorite playlist, and I almost bought you socks before picking something way better."
+  },
+  {
+    "id": "ss-03",
+    "category": "secret-santa-clues",
+    "tone": "mysterious",
+    "text": "Who am I? You borrowed a charger from me at least twice this year and still owe me a meme reply."
+  },
+  {
+    "id": "ss-04",
+    "category": "secret-santa-clues",
+    "tone": "funny",
+    "text": "Secret Santa confession: I wrapped your real present with way too much tape. Good luck getting it open!"
+  },
+  {
+    "id": "ss-05",
+    "category": "secret-santa-clues",
+    "tone": "mysterious",
+    "text": "Clue: My first name starts with a letter in CHRISTMAS, and I always grab the glazed donuts first."
+  },
+  {
+    "id": "ss-06",
+    "category": "secret-santa-clues",
+    "tone": "playful",
+    "text": "Do not peek at the group chat—your Secret Santa sits closer to you than you think (virtually or in person)!"
+  },
+  {
+    "id": "ss-07",
+    "category": "secret-santa-clues",
+    "tone": "funny",
+    "text": "Clue: We laughed way too hard at something completely unfunny last month. Ready to guess who stuffed this pocket?"
+  },
+  {
+    "id": "ss-08",
+    "category": "secret-santa-clues",
+    "tone": "mysterious",
+    "text": "Final hint before gift day: check who keeps replying with the snowman emoji in every thread."
+  },
+  {
+    "id": "ss-09",
+    "category": "secret-santa-clues",
+    "tone": "warm",
+    "text": "From your anonymous elf: something cozy and practical is headed your way—hope it makes your mornings brighter!"
+  },
+  {
+    "id": "ss-10",
+    "category": "secret-santa-clues",
+    "tone": "playful",
+    "text": "Try guessing my identity before Dec 25! Winner gets bragging rights until next year's Secret Santa draw."
+  }
+]

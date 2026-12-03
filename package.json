@@ -1,0 +1,24 @@
+{
+  "name": "christmas-stocking-notes",
+  "version": "1.0.0",
+  "description": "Open-source dataset of 60+ Christmas stocking note prompts, Secret Santa clues, and a zero-dependency Dec 25 .ics reminder generator.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://stuffmystocking.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-product-hao/christmas-stocking-notes.git"
+  },
+  "keywords": [
+    "christmas",
+    "secret-santa",
+    "holiday",
+    "ics-calendar",
+    "open-data",
+    "stocking-stuffers"
+  ],
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "ics": "node scripts/generate-christmas-ics.mjs"
+  }
+}
